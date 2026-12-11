@@ -1,0 +1,8 @@
+In about Eunice.txt:
+My name is [Eunice Conley].
+I am learning how to use Git for version control
+and GitHub for hosting and sharing my projects.
+
+Make sure you save all three files.
+
+I plan to learn the different aspects of software development. It may be beneficial to my future endeavors.
